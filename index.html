@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VANDEE — เฟอร์นิเจอร์และของแต่งบ้าน</title>
+    <meta name="description" content="โคมไฟ เครื่องครัว เตียงนอน และเฟอร์นิเจอร์สั่งทำจาก VANDEE จังหวัดสุพรรณบุรี" />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="assets/system.css" />
+    <link rel="stylesheet" href="assets/shop.css" />
+    <script defer src="assets/system.js"></script>
+    <script defer src="assets/catalog.js"></script>
+    <script defer src="assets/shop.js"></script>
+  </head>
+  <body>
+    <header class="bar row wrap">
+      <div data-brand></div>
+      <nav class="mainNav" data-label="เมนูหลัก|Main navigation">
+        <button data-menu="collectionsMenu" aria-expanded="false" aria-controls="collectionsMenu">
+          <span data-en="Collections">สินค้า</span><i data-icon="down" data-size="15"></i>
+        </button>
+        <a href="#custom-fit" data-en="Custom fit">เฟอร์นิเจอร์สั่งทำ</a
+        ><a href="#styling" data-en="Interior styling">ตกแต่งภายใน</a
+        ><a href="#studio" data-en="Contact">ติดต่อเรา</a>
+      </nav>
+      <div class="tools">
+        <div data-languages></div>
+        <button class="circle" data-label="ค้นหาสินค้า|Search pieces" data-search>
+          <i data-icon="search" data-size="23"></i>
+        </button>
+        <button class="circle" data-label="รายการโปรด|Saved pieces" data-saved>
+          <i data-icon="heart" data-size="22"></i>
+        </button>
+        <button class="btn" data-quote>
+          <span data-en="Request a quote">ขอใบเสนอราคา</span><i data-icon="upRight" data-size="17"></i>
+        </button>
+        <button
+          class="circle menu"
+          data-menu="mobileMenu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          data-label="เมนู|Menu"
+        >
+          <i data-icon="menu" data-size="24"></i>
+        </button>
+      </div>
+      <nav class="dropdown" id="collectionsMenu" hidden data-label="หมวดสินค้า|Collections"></nav>
+      <nav class="dropdown" id="mobileMenu" hidden data-label="เมนูบนมือถือ|Mobile navigation">
+        <a href="#collections" data-en="Collections">หมวดสินค้า</a>
+        <a href="#all" data-en="All pieces">สินค้าทั้งหมด</a>
+        <a href="#custom-fit" data-en="Custom fit">เฟอร์นิเจอร์สั่งทำ</a>
+        <a href="#styling" data-en="Interior styling">ตกแต่งภายใน</a>
+        <a href="#studio" data-en="About & contact">เกี่ยวกับเราและช่องทางติดต่อ</a>
+        <button class="btn" data-quote>
+          <span data-en="Request a quote">ขอใบเสนอราคา</span><i data-icon="upRight"></i>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div id="home">
+        <section class="hero wrap" data-label="ไอเดียแต่งบ้าน|Featured interiors">
+          <img
+            class="scene current"
+            src="assets/images/sala.jpg"
+            fetchpriority="high"
+            data-alt="ห้องนั่งเล่นโทนไม้อบอุ่นพร้อมโซฟาผ้าลินิน ภาพนามธรรม และโต๊ะเตี้ย|Warm timber living room with linen upholstery, abstract art and a low table"
+            alt=""
+          />
+          <img
+            class="scene"
+            src="assets/images/dining.jpg"
+            data-alt="โต๊ะอาหารตัวยาวในห้องที่มีแสงนุ่มนวล|A long dining table in a softly lit room"
+            alt=""
+            aria-hidden="true"
+          />
+          <img
+            class="scene"
+            src="assets/images/still.jpg"
+            data-alt="โต๊ะชาไม้กับเบาะสานข้างหน้าต่างทรงกลม|Low timber tea table and woven seats beside a round window"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="intro">
+            <div class="eyebrow" data-en="Suphan Buri, Thailand">สุพรรณบุรี ประเทศไทย</div>
+            <h1>
+              <span data-en="A home shaped">แต่งบ้าน</span><br /><em data-en="around you.">ในแบบของคุณ</em>
+            </h1>
+            <p>
+              <span data-en="Made-to-order furniture, home décor and "
+                >เฟอร์นิเจอร์สั่งทำ ของแต่งบ้าน และเครื่องใช้</span
+              ><br class="desktop" /><span data-en="interior styling for everyday living."
+                >ที่เข้ากับชีวิตประจำวันของคุณ</span
+              >
+            </p>
+            <a class="btn light" href="#collections"
+              ><span data-en="Explore collections">เลือกชมสินค้า</span><i data-icon="arrow"></i
+            ></a>
+          </div>
+          <div class="slidebar row">
+            <div class="meter" aria-live="polite">
+              <span id="number">01</span><span class="track"></span>03
+            </div>
+            <div class="actions">
+              <button class="circle" data-step="-1" data-label="ภาพก่อนหน้า|Previous interior">
+                <i data-icon="back" data-size="22"></i></button
+              ><button class="circle" data-step="1" data-label="ภาพถัดไป|Next interior">
+                <i data-icon="arrow" data-size="22"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="wrap collections" id="collections">
+          <div class="row sectionhead">
+            <h2 data-en="Our collections">สินค้าแนะนำ</h2>
+            <a class="link" href="#all"
+              ><span data-en="View all pieces">ดูสินค้าทั้งหมด</span><i data-icon="arrow" data-size="18"></i
+            ></a>
+          </div>
+          <div class="grid" id="families"></div>
+          <p
+            class="note small"
+            data-en="Prices shown are starting prices in Thai baht. Final prices depend on measurements and materials."
+          >
+            ราคาที่แสดงเป็นราคาเริ่มต้นในสกุลเงินบาท ราคาสุดท้ายขึ้นอยู่กับขนาดและวัสดุที่เลือก
+          </p>
+        </section>
+        <section class="feature" id="styling">
+          <img
+            src="assets/images/styling.jpg"
+            data-alt="หมอนอิง เครื่องปั้น และเฟอร์นิเจอร์ไม้ในห้องรับแสงธรรมชาติ|Textured cushions, ceramics and wood in a sunlit sitting room"
+            alt=""
+            loading="lazy"
+          />
+          <div>
+            <div class="eyebrow" data-en="Interior styling">ตกแต่งภายใน</div>
+            <h2>
+              <span data-en="Bring the room">จัดทุกมุม</span><br /><em data-en="together.">ให้ลงตัว</em>
+            </h2>
+            <p
+              data-en="Start with a piece you love. Tell us what you already own and how you use the room. Include ideas for lighting, layout and finishing touches in your brief."
+            >
+              เริ่มจากเฟอร์นิเจอร์ชิ้นโปรด บอกเราว่าคุณใช้ห้องนี้อย่างไร มีของชิ้นไหนที่อยากเก็บไว้ แล้วระบุสิ่งที่อยากปรับ
+              ไม่ว่าจะเป็นการจัดวาง แสงไฟ หรือของตกแต่ง
+            </p>
+            <button class="link" data-style>
+              <span data-en="Plan your interior styling">วางแผนตกแต่งห้อง</span
+              ><i data-icon="upRight" data-size="17"></i>
+            </button>
+          </div>
+        </section>
+        <section id="studio" class="studio wrap">
+          <div>
+            <div class="eyebrow" data-en="About VANDEE">เกี่ยวกับ VANDEE</div>
+            <h2 data-en="Get in touch">ติดต่อเรา</h2>
+            <strong class="legal">VANDEE DTK TRADING CO., LTD.</strong>
+            <p
+              data-en="We sell home decoration products, interior decorative items, furniture and household goods, including lamps and picture frames."
+            >
+              เราจำหน่ายของแต่งบ้าน ของตกแต่งภายใน เฟอร์นิเจอร์ และของใช้ในครัวเรือน รวมถึงโคมไฟและกรอบรูป
+            </p>
+            <address data-contact></address>
+            <details>
+              <summary data-en="What measurements do I need?">ต้องวัดขนาดอะไรบ้าง</summary>
+              <p
+                data-en="Start with the width, depth and height in centimetres. For fitted furniture, note the positions of doors, sockets and skirting boards. Estimates are fine for a first brief."
+              >
+                เริ่มจากวัดความกว้าง ความลึก และความสูงเป็นเซนติเมตร หากเป็นงานบิลต์อิน ให้ระบุตำแหน่งประตู ปลั๊กไฟ
+                และบัวพื้นในหมายเหตุด้วย เบื้องต้นใช้ขนาดโดยประมาณได้
+              </p>
+            </details>
+            <details>
+              <summary data-en="Can I choose a different material?">เลือกวัสดุอื่นได้ไหม</summary>
+              <p
+                data-en="Pick a finish on the product page or describe the fabric, wood or colour you prefer in your project notes."
+              >
+                เลือกวัสดุหรือสีในหน้าสินค้า หรือระบุชนิดผ้า ไม้ หรือสีที่ต้องการในช่องหมายเหตุ
+              </p>
+            </details>
+            <details>
+              <summary data-en="How is my quote calculated?">คิดราคาอย่างไร</summary>
+              <p
+                data-en="Prices shown are starting prices. Final prices depend on measurements and materials. Interior styling is quoted separately according to the scope of work."
+              >
+                ราคาที่แสดงเป็นราคาเริ่มต้น ราคาสุดท้ายขึ้นอยู่กับขนาดและวัสดุที่เลือก
+                ส่วนงานตกแต่งภายในจะประเมินราคาแยกตามขอบเขตงาน
+              </p>
+            </details>
+            <button class="btn" data-quote>
+              <span data-en="Request a quote">ขอใบเสนอราคา</span
+              ><i data-icon="upRight" data-size="17"></i>
+            </button>
+          </div>
+          <img
+            src="assets/images/studio.jpg"
+            data-alt="แสงยามบ่ายพาดผ่านพนักเก้าอี้ไม้|Afternoon light falling across wooden chairs"
+            alt=""
+            loading="lazy"
+          />
+        </section>
+      </div>
+      <section id="browse" class="wrap" hidden></section>
+    </main>
+    <footer class="wrap">
+      <div class="row">
+        <div data-brand></div>
+        <nav class="actions" data-label="เมนูท้ายหน้า|Footer">
+          <a href="#all" data-en="All pieces">สินค้าทั้งหมด</a
+          ><a href="#styling" data-en="Interior styling">ตกแต่งภายใน</a
+          ><a href="#studio" data-en="About & contact">เกี่ยวกับเราและช่องทางติดต่อ</a
+          ><a href="design-system.html" data-en="Design system ↗">คู่มือการออกแบบ ↗</a>
+        </nav>
+      </div>
+      <div class="row small">
+        <div>
+          VANDEE DTK TRADING CO., LTD.
+          <address data-contact></address>
+        </div>
+        <span
+          ><span data-en="Sample storefront">เว็บไซต์ตัวอย่าง</span> ·
+          <a href="credits.html" data-en="Photo credits">เครดิตภาพ</a></span
+        >
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+  </body>
+</html>

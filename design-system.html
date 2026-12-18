@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="คู่มือการออกแบบ VANDEE" />
+    <title>VANDEE — คู่มือการออกแบบ</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="assets/system.css" />
+    <link rel="stylesheet" href="assets/guide.css" />
+    <script defer src="assets/system.js"></script>
+    <script defer src="assets/catalog.js"></script>
+    <script defer src="assets/guide.js"></script>
+  </head>
+  <body>
+    <header class="row wrap">
+      <div data-brand></div>
+      <div class="actions">
+        <div data-languages></div>
+        <a class="link" href="index.html"
+          ><span data-en="Storefront">หน้าร้าน</span><i data-icon="upRight" data-size="17"></i
+        ></a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="cover">
+        <div>
+          <div class="eyebrow">VANDEE DTK TRADING CO., LTD.</div>
+          <h1 data-en="Design system">คู่มือการออกแบบ</h1>
+          <p
+            data-en="A working guide to VANDEE’s bilingual storefront, from typography and colour to product cards and pricing."
+          >
+            คู่มือสำหรับเว็บไซต์สองภาษาของ VANDEE ตั้งแต่การใช้ตัวอักษรและสี ไปจนถึงการแสดงสินค้าและราคา
+          </p>
+          <nav class="actions">
+            <a href="#identity" data-en="Identity">อัตลักษณ์</a><a href="#palette" data-en="Colour">สี</a
+            ><a href="#type" data-en="Type">ตัวอักษร</a><a href="#layout" data-en="Layout">การจัดวาง</a
+            ><a href="#components" data-en="Components">ส่วนประกอบ</a>
+          </nav>
+        </div>
+        <img
+          src="assets/images/studio.jpg"
+          alt=""
+          data-alt="แสงเฉียงบนพนักเก้าอี้ไม้|Timber chair backs and diagonal shadows"
+        />
+      </div>
+      <section id="identity">
+        <div>
+          <span class="eyebrow">01</span>
+          <h2 data-en="Identity">อัตลักษณ์</h2>
+          <p
+            data-en="Pair the house mark with VANDEE. Leave one symbol’s width around the signature. Keep the full legal name in Latin letters in both languages."
+          >
+            ใช้สัญลักษณ์รูปบ้านคู่กับชื่อ VANDEE เว้นระยะรอบโลโก้เท่ากับความกว้างของสัญลักษณ์
+            และคงชื่อบริษัทเต็มเป็นภาษาอังกฤษทั้งสองภาษา
+          </p>
+        </div>
+        <div class="signatures">
+          <div data-brand></div>
+          <div>
+            <img
+              alt=""
+              data-alt="สัญลักษณ์รูปบ้านของ VANDEE|VANDEE house mark"
+              width="68"
+              src="assets/mark.svg"
+            />
+          </div>
+        </div>
+      </section>
+      <section id="palette">
+        <div>
+          <span class="eyebrow">02</span>
+          <h2 data-en="Colour">ชุดสี</h2>
+          <p
+            data-en="Use ink on paper for text, linen for groups and wood for interaction. Choose a colour to copy its CSS variable."
+          >
+            ใช้สีหมึกบนพื้นสีกระดาษ สีลินินสำหรับจัดกลุ่มเนื้อหา และสีไม้สำหรับส่วนที่โต้ตอบได้ เลือกสีเพื่อคัดลอกตัวแปร CSS
+          </p>
+        </div>
+        <div>
+          <div class="palette"></div>
+          <p class="small" id="feedback" role="status"></p>
+        </div>
+      </section>
+      <section id="type">
+        <div>
+          <span class="eyebrow">03</span>
+          <h2 data-en="Typography">ตัวอักษร</h2>
+          <p
+            data-en="Pair Newsreader and DM Sans with Noto Serif Thai and Noto Sans Thai. Allow extra line height for Thai vowels and tone marks. Reserve italics for English."
+          >
+            จับคู่ Newsreader และ DM Sans กับ Noto Serif Thai และ Noto Sans Thai
+            เพิ่มระยะบรรทัดเพื่อรองรับสระและวรรณยุกต์ ใช้ตัวเอียงเฉพาะภาษาอังกฤษ
+          </p>
+        </div>
+        <div class="specimen">
+          <div>
+            <small data-en="Display · Newsreader 350">พาดหัว · Noto Serif Thai 350</small>
+            <div class="sample" data-en="A home shaped around you.">แต่งบ้านในแบบของคุณ</div>
+          </div>
+          <div>
+            <small data-en="Heading · Newsreader 400">หัวข้อ · Noto Serif Thai 400</small>
+            <h2 data-en="Our collections">สินค้าแนะนำ</h2>
+          </div>
+          <div>
+            <small data-en="Body · DM Sans 400">เนื้อหา · Noto Sans Thai 400</small>
+            <p data-en="Choose a finish to complement the wood in your home.">
+              เลือกวัสดุและสีให้เข้ากับโทนไม้ในบ้านของคุณ
+            </p>
+          </div>
+          <div>
+            <small data-en="Eyebrow · DM Sans 600">ป้ายกำกับ · Noto Sans Thai 500</small
+            ><span class="eyebrow" data-en="Suphan Buri, Thailand">สุพรรณบุรี ประเทศไทย</span>
+          </div>
+        </div>
+      </section>
+      <section id="layout">
+        <div>
+          <span class="eyebrow">04</span>
+          <h2 data-en="Layout">การจัดวาง</h2>
+          <p
+            data-en="Use three columns on desktop. At 700 px or less, stack featured categories and show products in two columns."
+          >
+            ใช้สามคอลัมน์บนจอใหญ่ เมื่อหน้าจอกว้างไม่เกิน 700 พิกเซล ให้เรียงหมวดแนะนำในแนวตั้งและจัดสินค้าเป็นสองคอลัมน์
+          </p>
+        </div>
+        <div>
+          <div class="grid study">
+            <img src="assets/images/pendants.jpg" alt="" data-alt="โคมไฟแขวน|Pendant lights" /><img
+              src="assets/images/board.jpg"
+              alt=""
+              data-alt="เครื่องครัวไม้|Wooden kitchenware"
+            /><img src="assets/images/bed.jpg" alt="" data-alt="เตียงไม้|Timber bed" />
+          </div>
+          <div id="measures"></div>
+          <p
+            class="small"
+            data-en="Choose natural light and visible textures. Place white headlines over the shaded side of a room."
+          >
+            เลือกภาพที่มีแสงธรรมชาติและเห็นผิวสัมผัสของวัสดุ วางพาดหัวสีขาวบนส่วนที่มีเงา
+          </p>
+        </div>
+      </section>
+      <section id="components">
+        <div>
+          <span class="eyebrow">05</span>
+          <h2 data-en="Components">ส่วนประกอบ</h2>
+          <p
+            data-en="These live examples use the storefront’s shared CSS and JavaScript. Try a finish or save the example piece here."
+          >
+            ตัวอย่างเหล่านี้ใช้ CSS และ JavaScript ชุดเดียวกับหน้าร้าน ทดลองเลือกวัสดุหรือบันทึกสินค้าตัวอย่างได้ที่นี่
+          </p>
+        </div>
+        <div class="specimen">
+          <div>
+            <small data-en="Actions · .btn / .btn.outline / .link"
+              >ปุ่มและลิงก์ · .btn / .btn.outline / .link</small
+            >
+            <div class="actions">
+              <a class="btn" href="index.html#all"
+                ><span data-en="Browse pieces">เลือกชมสินค้า</span><i data-icon="arrow"></i
+              ></a>
+              <button class="btn outline" id="reset" data-en="Reset sample">เริ่มใหม่</button
+              ><a class="link" href="index.html#styling"
+                ><span data-en="Interior styling">ตกแต่งภายใน</span
+                ><i data-icon="upRight" data-size="16"></i
+              ></a>
+            </div>
+          </div>
+          <div>
+            <small data-en="Line icons · icon(name, size)">ไอคอนเส้น · icon(name, size)</small>
+            <div id="icons" class="actions"></div>
+          </div>
+          <div>
+            <small data-en="Product card and finishes · tile(piece) / swatches(options)"
+              >การ์ดสินค้าและวัสดุ · tile(piece) / swatches(options)</small
+            >
+            <div class="sandbox">
+              <div id="card"></div>
+              <div>
+                <div id="finish"></div>
+                <label class="field"
+                  ><span data-en="Drop in cm">ระยะห้อย (ซม.)</span
+                  ><input id="width" inputmode="decimal" value="60"
+                /></label>
+                <button class="btn" id="preview">
+                  <span data-en="Preview selection">ดูตัวอย่าง</span
+                  ><i data-icon="arrow" data-size="18"></i>
+                </button>
+                <p class="small" id="selection" role="status"></p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <small data-en="Starting prices">ราคาเริ่มต้น</small>
+            <div id="pricing"></div>
+            <p data-en="Final prices depend on measurements and materials.">
+              ราคาสุดท้ายขึ้นอยู่กับขนาดและวัสดุที่เลือก
+            </p>
+            <p
+              class="small"
+              data-en="Lead with “From” and put the currency symbol before the amount. Explain what happens before visitors share information."
+            >
+              ใช้คำว่า “เริ่มต้น” และวางสัญลักษณ์สกุลเงินไว้หน้าตัวเลข แจ้งให้ผู้เข้าชมทราบว่าจะเกิดอะไรขึ้นก่อนให้ข้อมูล
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap row">
+      <a class="link" href="index.html"
+        ><span data-en="Back to VANDEE">กลับไปที่ VANDEE</span><i data-icon="arrow"></i></a
+      ><a class="link" href="credits.html" data-en="Credits">เครดิต</a>
+    </footer>
+  </body>
+</html>

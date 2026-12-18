@@ -1,0 +1,246 @@
+header {
+  height: var(--nav);
+  border-bottom: 1px solid var(--line);
+}
+.cover,
+section,
+.signatures,
+.sandbox {
+  display: grid;
+  align-items: center;
+}
+.cover {
+  grid-template-columns: 1.28fr 1fr;
+  gap: 5vw;
+  padding-block: 5vw var(--section);
+}
+.cover h1 {
+  margin: 34px 0 16px;
+}
+.cover img {
+  width: 100%;
+  aspect-ratio: 1.32;
+  object-fit: cover;
+}
+.cover p {
+  max-width: 44ch;
+  font-size: 18px;
+}
+nav {
+  margin-top: 32px;
+}
+nav a {
+  font-size: 14px;
+  margin-right: 10px;
+  border-bottom: 1px solid;
+}
+section {
+  border-top: 1px solid var(--line);
+  grid-template-columns: 1fr 2.1fr;
+  align-items: start;
+  gap: 7vw;
+  padding-block: 6vw;
+}
+section > div:first-child h2 {
+  margin: 20px 0 16px;
+}
+.signatures {
+  grid-template-columns: 1.7fr 1fr;
+}
+.signatures > div {
+  background: var(--linen);
+  display: grid;
+  place-items: center;
+  height: 220px;
+}
+.signatures > div + div {
+  background: var(--ink);
+}
+.signatures > div + div img {
+  filter: brightness(0) invert(0.95);
+}
+.palette {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px 14px;
+}
+.palette button {
+  text-align: left;
+  font-size: 14px;
+}
+.palette b {
+  display: block;
+  aspect-ratio: 1.4;
+  margin-bottom: 12px;
+  border-radius: var(--radius);
+  border: 1px solid #0001;
+}
+.palette span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+#feedback,
+#selection {
+  margin-top: 16px;
+  min-height: 24px;
+}
+.specimen > div + div,
+#measures .row {
+  padding-top: 22px;
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.specimen small {
+  display: block;
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+.sample {
+  font: 350 var(--h1)/1 var(--display);
+  letter-spacing: -0.035em;
+}
+.study img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+#measures {
+  margin-bottom: 26px;
+}
+#measures .row {
+  font-size: 14px;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+#icons {
+  gap: 22px;
+}
+.sandbox {
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+.field {
+  margin-block: 20px;
+}
+.specimen p + p {
+  margin-top: 12px;
+}
+footer {
+  background: var(--linen);
+  padding-block: 40px;
+}
+.credits {
+  padding-block: var(--section);
+}
+.credits h1 {
+  margin-bottom: 24px;
+}
+.credits p {
+  max-width: 64ch;
+  margin-bottom: 30px;
+}
+.credits a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.credits li {
+  padding-block: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.credits ul {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 40px;
+}
+@media (max-width: 900px) {
+  .cover,
+  section {
+    grid-template-columns: 1fr;
+    padding-block: 54px;
+  }
+  .cover img {
+    max-height: 360px;
+  }
+  section > div:first-child p {
+    max-width: 52ch;
+  }
+  .palette {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .signatures > div {
+    height: 150px;
+  }
+  .study {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 550px) {
+  .cover p {
+    font-size: 16px;
+  }
+  .signatures .brand {
+    font-size: 24px;
+  }
+  .signatures > div + div img {
+    width: 44px;
+  }
+  .sandbox {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .sandbox .piece .frame {
+    aspect-ratio: 1.2;
+  }
+  #measures .row {
+    font-size: 12px;
+  }
+}
+#pricing {
+  margin: 14px 0;
+}
+#pricing .row {
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.study img:first-child,
+.sandbox .piece img {
+  object-position: center 5%;
+}
+section,
+section > div,
+.sandbox > div,
+.cover > div {
+  min-width: 0;
+}
+:lang(th) :is(.cover h1, .credits h1, .sample) {
+  font-size: clamp(34px, 4.5vw, 80px);
+}
+:lang(th) section h2 {
+  font-size: clamp(30px, 3vw, 56px);
+}
+.signatures .brand {
+  font-size: clamp(21px, 2.35vw, 36px);
+}
+header .actions {
+  flex-wrap: nowrap;
+}
+footer.row {
+  flex-wrap: wrap;
+}
+@media (max-width: 550px) {
+  header .link {
+    display: none;
+  }
+  #measures .row {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .signatures .brand {
+    font-size: 18px;
+  }
+  .signatures .brand img {
+    width: 25px;
+  }
+}

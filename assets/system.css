@@ -1,0 +1,544 @@
+@font-face {
+  font-family: Newsreader;
+  src: url(fonts/newsreader-latin-standard-normal.woff2) format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Newsreader;
+  src: url(fonts/newsreader-latin-standard-italic.woff2) format('woff2');
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url(fonts/dm-sans-latin-wght-normal.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --paper: #faf8f3;
+  --white: #fffdf8;
+  --linen: #eee9df;
+  --ink: #31271f;
+  --muted: #6b6156;
+  --line: #d6cfc2;
+  --wood: #815636;
+  --moss: #63664f;
+  --display: Newsreader, Georgia, serif;
+  --text: 'DM Sans', Arial, sans-serif;
+  --gutter: clamp(24px, 5.2vw, 106px);
+  --gap: clamp(18px, 1.8vw, 40px);
+  --section: clamp(68px, 7.5vw, 132px);
+  --radius: 3px;
+  --nav: 84px;
+  --transition: 220ms ease;
+  --h1: clamp(70px, 6.23vw, 118px);
+  --h2: clamp(42px, 3.55vw, 76px);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav);
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 16px/1.55 var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+p,
+figure,
+fieldset,
+ul {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+.pieceName {
+  font-family: var(--display);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.038em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: var(--h1);
+  font-weight: 350;
+  line-height: 0.99;
+}
+h2 {
+  font-size: var(--h2);
+}
+h3 {
+  font-size: clamp(30px, 2.2vw, 44px);
+}
+p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+small,
+.small {
+  font-size: 14px;
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+button,
+fieldset,
+legend {
+  background: none;
+  padding: 0;
+  border: 0;
+}
+button {
+  line-height: 1.3;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+svg {
+  flex: none;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 2px solid var(--wood);
+  outline-offset: 4px;
+}
+.wrap {
+  padding-inline: var(--gutter);
+}
+.row,
+.actions,
+.brand,
+.btn,
+.link,
+.circle,
+.eyebrow {
+  display: flex;
+  align-items: center;
+}
+.row {
+  justify-content: space-between;
+  gap: 16px;
+}
+.actions {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font: 500 36px/1 var(--display);
+  letter-spacing: 0.044em;
+  width: max-content;
+  gap: 10px;
+  padding-top: 6px;
+}
+.brand img {
+  margin-top: -7px;
+}
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.19em;
+  font-weight: 600;
+  gap: 15px;
+  line-height: 1.5;
+}
+.eyebrow:before {
+  content: '';
+  width: 35px;
+  height: 1px;
+  background: currentColor;
+}
+.btn,
+.link,
+.circle {
+  justify-content: center;
+  transition:
+    background var(--transition),
+    color var(--transition),
+    border-color var(--transition);
+}
+.btn,
+.link {
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 550;
+  gap: 20px;
+  width: fit-content;
+}
+.btn {
+  padding: 0 23px;
+  min-height: 50px;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: var(--white);
+  border: 1px solid transparent;
+}
+.btn.light {
+  color: var(--ink);
+  background: var(--paper);
+}
+.btn.outline {
+  color: var(--ink);
+  border-color: var(--line);
+  background: transparent;
+}
+.btn:hover:not(:disabled) {
+  background: var(--wood);
+  color: white;
+}
+.btn.light:hover {
+  background: var(--linen);
+  color: var(--ink);
+}
+.link {
+  gap: 12px;
+  padding-block: 5px;
+  border-bottom: 1px solid;
+}
+.link:hover {
+  color: var(--wood);
+}
+.circle {
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+.circle:hover,
+.circle[aria-expanded='true'] {
+  background: var(--linen);
+}
+.frame {
+  display: block;
+  overflow: hidden;
+  background: var(--linen);
+  border-radius: var(--radius);
+}
+.frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.25, 0.6, 0.35, 1);
+}
+@media (hover: hover) {
+  :is(button, a):hover > .frame img {
+    transform: scale(1.045);
+  }
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 42px var(--gap);
+}
+.tile {
+  position: relative;
+}
+.piece {
+  display: block;
+  text-align: left;
+  width: 100%;
+}
+.piece .frame {
+  aspect-ratio: 4/4.5;
+}
+.pieceName {
+  display: block;
+  font-size: clamp(25px, 2vw, 36px);
+  margin: 21px 0 5px;
+}
+.price {
+  font-size: 15px;
+  font-weight: 450;
+  color: var(--muted);
+}
+.heart {
+  background: var(--paper);
+}
+.tile .heart {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+}
+.heart[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+.field,
+legend {
+  font-size: 14px;
+  font-weight: 550;
+  display: block;
+}
+.field small,
+legend span {
+  font-weight: 400;
+  color: var(--muted);
+  margin-left: 6px;
+}
+.field :is(input, textarea, select) {
+  border: 1px solid #bcb3a6;
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  width: 100%;
+  background: transparent;
+  margin-top: 7px;
+  font-size: 16px;
+  font-weight: 400;
+  display: block;
+}
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+.finishes {
+  display: flex;
+  gap: 6px;
+}
+.finishes label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 46px;
+  cursor: pointer;
+}
+.finishes input {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  cursor: pointer;
+  border-radius: 50%;
+  background: var(--tone);
+  box-shadow: inset 0 0 0 1px #0001;
+}
+.finishes input:checked {
+  outline: 1px solid var(--ink);
+  outline-offset: 3px;
+}
+.finishes input:focus-visible {
+  outline: 3px solid var(--wood);
+}
+.finishes legend {
+  margin-bottom: 6px;
+}
+@media (max-width: 940px) {
+  :root {
+    --nav: 72px;
+    --gutter: 4vw;
+    --h1: 68px;
+  }
+  .brand {
+    font-size: 32px;
+  }
+  .brand img {
+    width: 36px;
+  }
+}
+@media (max-width: 700px) {
+  :root {
+    --gutter: 5.3vw;
+    --gap: 14px;
+    --h1: clamp(44px, 12.4vw, 70px);
+    --h2: 38px;
+    --nav: 68px;
+  }
+  body {
+    font-size: 15px;
+  }
+  .brand {
+    font-size: 27px;
+    gap: 6px;
+  }
+  .brand img {
+    width: 31px;
+  }
+  .btn {
+    padding-inline: 18px;
+    gap: 15px;
+    min-height: 48px;
+  }
+  .eyebrow {
+    font-size: 10px;
+    gap: 11px;
+  }
+  .eyebrow:before {
+    width: 26px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 28px;
+  }
+  .piece .frame {
+    aspect-ratio: 3/4;
+  }
+  .pieceName {
+    margin-top: 15px;
+    font-size: 22px;
+  }
+  .price,
+  .link {
+    font-size: 13px;
+  }
+  .tile .heart {
+    top: 7px;
+    right: 7px;
+    width: 37px;
+    height: 37px;
+  }
+  .tile .heart svg {
+    width: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@font-face {
+  font-family: 'Noto Sans Thai';
+  src: url(fonts/noto-sans-thai-thai-wght-normal.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Thai';
+  src: url(fonts/noto-serif-thai-thai-wght-normal.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --display: Newsreader, 'Noto Serif Thai', serif;
+  --text: 'DM Sans', 'Noto Sans Thai', sans-serif;
+}
+:lang(th):is(h1, h2, h3, .pieceName, .sample) {
+  line-height: 1.36;
+  letter-spacing: -0.015em;
+}
+:lang(th) em {
+  font-style: normal;
+}
+:lang(th) .eyebrow {
+  letter-spacing: 0.035em;
+  font-size: 14px;
+  font-weight: 500;
+}
+:lang(th) button,
+:lang(th) .btn,
+:lang(th) .link {
+  line-height: 1.6;
+}
+:lang(th) :is(.btn, .link) {
+  font-size: 15px;
+}
+:lang(th) .pieceName {
+  font-size: clamp(20px, 1.75vw, 34px);
+}
+:lang(th) .field :is(select, input) {
+  line-height: 1.65;
+}
+.languages {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  font: 500 13px/1.2 var(--text);
+  color: var(--muted);
+}
+.languages button {
+  min-width: 34px;
+  min-height: 42px;
+  position: relative;
+  letter-spacing: 0.04em;
+}
+.languages span {
+  color: #a29281;
+}
+.languages button[aria-pressed='true'] {
+  font-weight: 750;
+  color: var(--ink);
+}
+.languages button[aria-pressed='true']:before {
+  position: absolute;
+  bottom: 7px;
+  left: 21%;
+  right: 21%;
+  height: 1px;
+  background: currentColor;
+  content: '';
+}
+.languages button:hover {
+  color: var(--wood);
+}
+header .brand {
+  font-size: 31px;
+  gap: 8px;
+}
+header .brand img {
+  width: 36px;
+}
+header {
+  background: var(--paper);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+@media (max-width: 700px) {
+  header .brand {
+    font-size: 23px;
+    gap: 4px;
+  }
+  header .brand img {
+    width: 27px;
+  }
+  header.row {
+    gap: 4px;
+  }
+  .languages {
+    font-size: 12px;
+  }
+  .languages button {
+    min-width: 30px;
+  }
+  :lang(th) .pieceName {
+    font-size: 19px;
+  }
+}
+@media (max-width: 380px) {
+  header .brand {
+    font-size: 20px;
+  }
+  header .brand img {
+    width: 23px;
+  }
+}
